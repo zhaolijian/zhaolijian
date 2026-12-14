@@ -22,11 +22,11 @@
 
 ### 最近在写
 
-- [AI 搜索时代，品牌的可摘录性比曝光更重要](https://github.com/zhaolijian/ProductThinking/blob/main/essays/geo-ai-search.md)
-- [把 Agent 当受控工作流来设计](https://github.com/zhaolijian/ProductThinking/blob/main/essays/agent-workflow-boundaries.md)
-- [0→1 的关键动作不是做出来，而是早点判断该不该继续](https://github.com/zhaolijian/ProductThinking/blob/main/essays/zero-to-one-stop-loss.md)
-- [用户说「想要一个 XX」时，产品经理该怎么翻译成需求？](https://github.com/zhaolijian/ProductThinking/blob/main/essays/requirements-value-formula.md)
-- [40+ 款竞品调研后，我关掉了自己的项目](https://github.com/zhaolijian/ProductThinking/blob/main/essays/competitor-research-differentiation.md)
+- [AI 搜索时代，品牌的可摘录性比曝光更重要](https://github.com/zhaolijian/ProductThinking/blob/master/essays/geo-ai-search.md)
+- [把 Agent 当受控工作流来设计](https://github.com/zhaolijian/ProductThinking/blob/master/essays/agent-workflow-boundaries.md)
+- [0→1 的关键动作不是做出来，而是早点判断该不该继续](https://github.com/zhaolijian/ProductThinking/blob/master/essays/zero-to-one-stop-loss.md)
+- [用户说「想要一个 XX」时，产品经理该怎么翻译成需求？](https://github.com/zhaolijian/ProductThinking/blob/master/essays/requirements-value-formula.md)
+- [40+ 款竞品调研后，我关掉了自己的项目](https://github.com/zhaolijian/ProductThinking/blob/master/essays/competitor-research-differentiation.md)
 
 ### 联系
 
