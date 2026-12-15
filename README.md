@@ -5,6 +5,7 @@
 我关心的不是「能不能把 AI 做出来」，而是能不能把模糊的大模型能力拆成**可观测、可回测、能止损**的产品链路。
 
 - 🖥️ 作品集（GEO / 阅记）：**[zhaolijian.github.io](https://zhaolijian.github.io)**
+- ✍️ 产品思考：[ProductThinking](https://github.com/zhaolijian/ProductThinking)
 - 🎯 方向：AI 应用 / Agent 产品 / B 端 AI
 - 📍 开放机会中
 
